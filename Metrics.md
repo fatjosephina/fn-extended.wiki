@@ -1,5 +1,7 @@
 ## Background
-* To understand what sort of designs are possible and create a design guide for myself, I first studied the metrics present in Fortnite with a metrics level.
+![image](https://github.com/fatjosephina/fn-extended/assets/55261891/802aef6d-b518-484f-9aa2-11f941032fac)
+
+* To understand what sort of designs are possible and create a design guide for myself, I first studied the metrics present in Fortnite with a metrics gym.
 * I used powers of 2, which are not normally standard in game creation but which are the default settings for Fortnite.
 ## Metrics
 ### Jump Height
