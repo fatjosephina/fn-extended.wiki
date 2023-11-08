@@ -20,5 +20,8 @@
 * 24 units. Fortnite standard.
 ### Door Height
 * 224 units minimum. Fortnite standard.
+### Hallway Widths
+* **Standard Hallway:** 516 units. Fortnite standard for wall pieces.
+* **Large Hallway:** 1032 units. Twice as large as the standard hallway.
 ## Differences from Base Fortnite
 * Since I want a faster-paced action game, the player sprint will recharge immediately when the player stops sprinting. The sprint recharge is also faster than the default speed.
